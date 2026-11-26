@@ -2,6 +2,8 @@
 
 A cinematic portfolio for [HemashreeVI](https://github.com/HemashreeVI): scroll to clear the dust and watch the **real Earth rise over the real Moon**, fly 384,400 km home, then **pilot the Eagle** across the globe. Each of 19 countries holds one project.
 
+<p align="center"><a href="https://hemashreevi.github.io/tranquility-base/"><img src="https://img.shields.io/badge/%E2%96%B6_Try_it_live-in_your_browser-6f42c1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Try it live in your browser"></a></p>
+
 ![The Earth rising over the Moon's limb, under the EARTHRISE title](docs/screenshots/02-earthrise.jpg)
 
 ## The film
